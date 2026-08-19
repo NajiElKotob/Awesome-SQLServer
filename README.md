@@ -36,6 +36,7 @@ Microsoft SQL Server is a relational database management system (RDBMS) that sup
     * [The A to S of Azure Data Studio :tv:](https://www.youtube.com/watch?v=F0bIBFuH93c)
     * [What's happening to Azure Data Studio?](https://learn.microsoft.com/en-us/azure-data-studio/whats-happening-azure-data-studio?tabs=dev) - Azure Data Studio officially retires on February 28, 2026
 * [Visual Studio Code](https://code.visualstudio.com/) - Free. Built on open source. Runs everywhere.
+* [DBTool](https://github.com/achi777/db-tool) - Free and open source (AGPL-3.0). Desktop client for SQL Server 2012+ alongside PostgreSQL, MySQL, MariaDB, SQLite and Oracle. Windows, macOS and Linux.
   - [Get started with the MSSQL extension for VS Code 📺](https://www.youtube.com/playlist?list=PL3EZ3A8mHh0xv6HXxjln5U6JwqSDrh2wG)
 
 
